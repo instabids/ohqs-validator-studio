@@ -1,9 +1,9 @@
 {
   "projectTitle": "OHQS Schema Validator & Linter Studio",
-  "description": "Zero-dependency, zero-cookie client-side validator and linter studio for Open Home Quote Standard (OHQS v1.10.0) forms (59), 5-module trade packs (57), and flagship municipal city overlays (71 across 45 states + DC) with JSON report export and ohqs-validate-action@v1 CI workflow generation.",
+  "description": "Zero-dependency, zero-cookie client-side validator and linter studio for Open Home Quote Standard (OHQS v1.11.0) forms (59), 5-module trade packs (57), and flagship municipal city overlays (75 across 45 states + DC) with JSON report export and ohqs-validate-action@v1 CI workflow generation.",
   "folders": ["site", "tests"],
   "rules": [
-    "Validate OHQS v1.10.0 structural rules, bilingual EN/ES fields, RFC 0001 conditional branching, official .gov overlay URLs, verbatim public disclaimers, and zero-price/zero-PII boundaries strictly client-side.",
+    "Validate OHQS v1.11.0 structural rules, bilingual EN/ES fields, RFC 0001 conditional branching, official .gov overlay URLs, verbatim public disclaimers, and zero-price/zero-PII boundaries strictly client-side.",
     "Never collect personal contact details or invent dollar prices."
   ]
 }
