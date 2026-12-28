@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate ohqs-validator-studio bundled OHQS v1.6.0 snapshots, zero-storage/XSS invariants, and link hygiene."""
+"""Validate ohqs-validator-studio bundled OHQS v1.7.0 snapshots, zero-storage/XSS invariants, and link hygiene."""
 import json
 import re
 import sys
@@ -8,12 +8,7 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 HELD_STATES = {"UT", "NJ", "CT", "RI", "ID"}
-EXCLUDED_OVERLAYS = {
-    "in-greenwood__residential-roof-hvac-fence-deck-window-siding",
-    "ky-paducah__residential-building-and-trade-permits",
-    "vt-burlington__short-form-exterior-and-trade-permits",
-    "dc-washington__permitting-process-plats-solar-and-interior",
-}
+EXCLUDED_OVERLAYS: set[str] = set()
 
 
 def main() -> int:
@@ -35,12 +30,12 @@ def main() -> int:
 
     assert len(forms) == 47, f"Expected 47 OHQS forms, got {len(forms)}"
     assert five["total_packs"] == 45 and len(five["packs"]) == 45, f"Expected 45 5-module packs, got {len(five['packs'])}"
-    assert ov_doc["total_overlays"] == 53 and len(overlays) == 53, f"Expected 53 overlays, got {len(overlays)}"
+    assert ov_doc["total_overlays"] == 57 and len(overlays) == 57, f"Expected 57 overlays, got {len(overlays)}"
 
     states = {o["state"] for o in overlays}
     cities = {(o["city"], o["state"]) for o in overlays}
-    assert len(states) == 32 and not (states & HELD_STATES), f"Unexpected states: {states}"
-    assert len(cities) == 39, f"Expected 39 cities, got {len(cities)}"
+    assert len(states) == 36 and "DC" in states and not (states & HELD_STATES), f"Unexpected jurisdictions: {states}"
+    assert len(cities) == 43, f"Expected 43 cities, got {len(cities)}"
     assert not ({o["overlay_id"] for o in overlays} & EXCLUDED_OVERLAYS), "Wave 9 in_audit overlay leaked"
 
     for o in overlays:
