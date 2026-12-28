@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate ohqs-validator-studio bundled OHQS v1.11.0 snapshots, zero-storage/XSS invariants, and link hygiene."""
+"""Validate ohqs-validator-studio bundled OHQS v1.11.1 snapshots, zero-storage/XSS invariants, and link hygiene."""
 import json
 import re
 import sys
