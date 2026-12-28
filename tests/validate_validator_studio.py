@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate ohqs-validator-studio bundled OHQS v1.7.0 snapshots, zero-storage/XSS invariants, and link hygiene."""
+"""Validate ohqs-validator-studio bundled OHQS v1.8.0 snapshots, zero-storage/XSS invariants, and link hygiene."""
 import json
 import re
 import sys
@@ -28,8 +28,8 @@ def main() -> int:
     ov_doc = json.loads(ov_raw)
     overlays = ov_doc["overlays"]
 
-    assert len(forms) == 47, f"Expected 47 OHQS forms, got {len(forms)}"
-    assert five["total_packs"] == 45 and len(five["packs"]) == 45, f"Expected 45 5-module packs, got {len(five['packs'])}"
+    assert len(forms) == 50, f"Expected 50 OHQS forms, got {len(forms)}"
+    assert five["total_packs"] == 48 and len(five["packs"]) == 48, f"Expected 48 5-module packs, got {len(five['packs'])}"
     assert ov_doc["total_overlays"] == 57 and len(overlays) == 57, f"Expected 57 overlays, got {len(overlays)}"
 
     states = {o["state"] for o in overlays}

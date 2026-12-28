@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>OHQS Schema Validator &amp; Linter Studio (v1.7.0) — Forms, 5-Module Packs &amp; Overlays</title>
+    <title>OHQS Schema Validator &amp; Linter Studio (v1.8.0) — Forms, 5-Module Packs &amp; Overlays</title>
     <meta
       name="description"
-      content="Zero-dependency, zero-cookie client-side validator and linter for Open Home Quote Standard (OHQS v1.7.0) bilingual forms, 5-module trade packs, and municipal .gov city overlays, with JSON report export and ohqs-validate-action@v1 CI snippet generation."
+      content="Zero-dependency, zero-cookie client-side validator and linter for Open Home Quote Standard (OHQS v1.8.0) bilingual forms, 5-module trade packs, and municipal .gov city overlays, with JSON report export and ohqs-validate-action@v1 CI snippet generation."
     />
     <style>
       :root {
@@ -237,10 +237,10 @@
   <body>
     <header>
       <div class="wrap">
-        <p class="eyebrow">InstaBids Labs, Inc. · OHQS v1.7.0 Developer &amp; AI-Agent Tooling</p>
+        <p class="eyebrow">InstaBids Labs, Inc. · OHQS v1.8.0 Developer &amp; AI-Agent Tooling</p>
         <h1>OHQS Schema Validator &amp; Linter Studio</h1>
         <p>
-          Paste or load any <strong>Open Home Quote Standard (OHQS v1.7.0)</strong> bilingual form, 5-module trade pack, or municipal <code>.gov</code> city overlay to run instant structural, RFC 0001 conditional branching, and public-record boundary checks 100% client-side — zero cookies, zero storage, zero network uploads.
+          Paste or load any <strong>Open Home Quote Standard (OHQS v1.8.0)</strong> bilingual form, 5-module trade pack, or municipal <code>.gov</code> city overlay to run instant structural, RFC 0001 conditional branching, and public-record boundary checks 100% client-side — zero cookies, zero storage, zero network uploads.
         </p>
         <div class="links">
           <a class="primary" href="https://instabids.ai/us/scope-checklists" rel="nofollow noopener noreferrer">Scope Checklists Hub on instabids.ai</a>
@@ -253,9 +253,9 @@
     </header>
 
     <main class="wrap">
-      <section class="stats" aria-label="Bundled OHQS v1.7.0 corpus">
-        <div class="stat"><strong>47</strong><span>OHQS v1.7.0 Forms</span></div>
-        <div class="stat"><strong>45</strong><span>Live 5-Module Trade Packs</span></div>
+      <section class="stats" aria-label="Bundled OHQS v1.8.0 corpus">
+        <div class="stat"><strong>50</strong><span>OHQS v1.8.0 Forms</span></div>
+        <div class="stat"><strong>48</strong><span>Live 5-Module Trade Packs</span></div>
         <div class="stat"><strong>57</strong><span>Flagship .gov Overlays (35 States + DC)</span></div>
         <div class="stat"><strong>100% Local</strong><span>Zero Storage · Zero Invented Prices</span></div>
       </section>
@@ -264,12 +264,12 @@
         <section class="card" aria-label="JSON payload editor">
           <h2>1. Load Sample or Paste OHQS JSON</h2>
           <p class="sub">
-            Switch artifact type to inspect any bundled OHQS v1.7.0 record, paste your own JSON, or load an intentional invalid fixture to test linter diagnostics.
+            Switch artifact type to inspect any bundled OHQS v1.8.0 record, paste your own JSON, or load an intentional invalid fixture to test linter diagnostics.
           </p>
           <div class="toolbar">
             <select id="artifact-kind" aria-label="Artifact type">
-              <option value="form">OHQS Form (47 samples)</option>
-              <option value="five_module">5-Module Trade Pack (45 samples)</option>
+              <option value="form">OHQS Form (50 samples)</option>
+              <option value="five_module">5-Module Trade Pack (48 samples)</option>
               <option value="overlay">Municipal City Overlay (57 samples)</option>
             </select>
             <select id="sample-select" aria-label="Select sample record"></select>
@@ -277,7 +277,7 @@
           <div class="toolbar">
             <button type="button" id="validate-btn" class="btn primary">Run Validator &amp; Linter</button>
             <button type="button" id="invalid-btn" class="btn">Load Invalid Fixture</button>
-            <button type="button" id="batch-btn" class="btn">Batch-Validate All 149 Records</button>
+            <button type="button" id="batch-btn" class="btn">Batch-Validate All 155 Records</button>
           </div>
           <textarea id="json-input" spellcheck="false" aria-label="OHQS JSON input"></textarea>
         </section>
@@ -285,7 +285,7 @@
         <div>
           <section class="card" aria-label="Validation results">
             <h2>2. Live Validation &amp; Hygiene Report</h2>
-            <div id="verdict" class="verdict pass">Loading OHQS v1.7.0 corpus...</div>
+            <div id="verdict" class="verdict pass">Loading OHQS v1.8.0 corpus...</div>
             <ul id="checks-list" class="check-list"></ul>
             <div class="toolbar" style="margin-top:0.85rem;margin-bottom:0;">
               <button type="button" id="export-report" class="btn">Download JSON Report</button>
@@ -316,7 +316,7 @@
       </div>
 
       <footer>
-        Studio code: <strong>MIT License</strong>. Bundled OHQS v1.7.0 sample snapshots: <strong>CC BY 4.0</strong> by <strong>InstaBids Labs, Inc.</strong>
+        Studio code: <strong>MIT License</strong>. Bundled OHQS v1.8.0 sample snapshots: <strong>CC BY 4.0</strong> by <strong>InstaBids Labs, Inc.</strong>
         (<a href="https://instabids.ai" rel="nofollow noopener noreferrer">instabids.ai</a>).
         Zero cookies, zero storage, zero telemetry, zero invented dollar prices.
       </footer>
@@ -455,7 +455,7 @@
 
           add(orderOk, "Unique IDs & Ascending Order", orderOk ? "All question IDs unique and strictly ascending." : details.join("; "));
           add(bilingualOk, "Bilingual EN/ES Prompts", bilingualOk ? "All labels and prompts have non-empty EN & ES text." : details.join("; "));
-          add(answerOk, "Answer Types (choice/text/measurement/yes_no)", answerOk ? "All answer definitions conform to OHQS v1.7.0." : details.join("; "));
+          add(answerOk, "Answer Types (choice/text/measurement/yes_no)", answerOk ? "All answer definitions conform to OHQS v1.8.0." : details.join("; "));
           add(whenOk, "RFC 0001 Conditional Branching", whenOk ? "All when.question parents precede children with non-empty any_of." : details.join("; "));
         } else if (kind === "five_module") {
           const pid = String(obj.pack_id || "").trim();
@@ -659,9 +659,9 @@
         const oPass = state.overlays.filter((o) => validateRecord("overlay", o).ok).length;
         renderReport({
           ok: fPass === state.forms.length && mPass === state.fivePacks.length && oPass === state.overlays.length,
-          kind: "batch-corpus-v1.7.0",
+          kind: "batch-corpus-v1.8.0",
           checks: [
-            { ok: fPass === state.forms.length, name: "OHQS v1.7.0 Forms", detail: `${fPass}/${state.forms.length} forms passed all structural, bilingual, RFC 0001 & hygiene checks.` },
+            { ok: fPass === state.forms.length, name: "OHQS v1.8.0 Forms", detail: `${fPass}/${state.forms.length} forms passed all structural, bilingual, RFC 0001 & hygiene checks.` },
             { ok: mPass === state.fivePacks.length, name: "5-Module Trade Packs", detail: `${mPass}/${state.fivePacks.length} packs passed all structure, bilingual public_text & hygiene checks.` },
             { ok: oPass === state.overlays.length, name: "Flagship Municipal .gov Overlays", detail: `${oPass}/${state.overlays.length} overlays across 35 states + DC passed .gov URL, SHA-256, disclaimer & hygiene checks.` },
           ],
