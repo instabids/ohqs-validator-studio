@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "license": "CC-BY-4.0",
   "checked_on": "2026-12-28",
+  "total_overlays": 77,
   "default_public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with your local building department. InstaBids does not check, verify, or require contractor licenses or insurance.",
-  "total_overlays": 75,
   "overlays": [
     {
       "overlay_id": "fl-lighthouse-point__artificial-turf",
@@ -3789,6 +3789,77 @@
       "license": "CC-BY-4.0"
     },
     {
+      "overlay_id": "az-phoenix__work-exempt-from-permit-building-and-electrical",
+      "city": "Phoenix",
+      "state": "AZ",
+      "county": "Maricopa",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.replacement",
+        "roof.repair",
+        "fence.installation",
+        "deck.installation",
+        "siding.replacement",
+        "drywall.repair",
+        "drywall.installation",
+        "swimming_pool.installation",
+        "electrical_panel.repair",
+        "electrical_panel.replacement",
+        "appliance.repair",
+        "concrete.installation"
+      ],
+      "local_building_department": "City of Phoenix Planning & Development Department",
+      "ordinance_or_packet": "City of Phoenix 2024 Building Construction Code (PBCC) Ch. 1 [A], Sec. 105.2 — Work Exempt from Permit (Ord. G-7397, eff. Aug. 1, 2025)",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City of Phoenix 2024 PBCC Ch. 1 [A], Sec. 105.2 (Ord. G-7397, eff. Aug. 1, 2025) exempts one-story detached accessory structures <=200 sq ft (excluding storm shelters; unaltered shipping containers <=320 sq ft; subject to Zoning Ordinance), non-pool-barrier fences <=3 ft and same-material/height/location single-family fence replacements (fences 3–7 ft require a City code/Zoning permit only), retaining walls <=40 inches from top of footing, platforms/sidewalks/driveways <=30 inches above adjacent grade, same-material roof replacement or recover, nonstructural exterior covering over existing weatherproof covering (EIFS requires a permit), minor wall/ceiling patching, above-ground prefabricated pools <18 inches deep and <=5,000 gallons, and like-for-like <=60A switches/outlets or <=125A breakers other than service disconnects (informational summary—verify current local rules directly with Phoenix Planning & Development).",
+        "es": "El Código de Construcción de Phoenix 2024 (PBCC Cap. 1 [A], Sec. 105.2, Ord. G-7397, vigente desde el 1 de agosto de 2025) exime estructuras accesorias independientes de un piso <=200 pies cuadrados (sin incluir refugios contra tormentas; contenedores sin modificar <=320 pies cuadrados; sujeto a la Ordenanza de Zonificación), cercas que no sean barreras de piscina <=3 pies y reemplazos iguales de cercas residenciales permitidas en el mismo lugar y altura (cercas de 3 a 7 pies requieren permiso de código municipal y zonificación únicamente), muros de contención <=40 pulgadas desde la parte superior de la zapata, plataformas/aceras/entradas <=30 pulgadas sobre el nivel adyacente, reemplazo o recubrimiento de techo con el mismo material, revestimiento exterior no estructural sobre cubierta impermeable existente (EIFS sí requiere permiso), parches menores en paredes o techos, piscinas prefabricadas sobre el suelo de <18 pulgadas de profundidad y <=5,000 galones, y reemplazos iguales de interruptores/contactos <=60A o pastillas <=125A que no sean desconectadores de servicio (resumen informativo; confirme las reglas vigentes directamente con Phoenix Planning & Development)."
+      },
+      "submittal_checklist": [
+        "Confirm fence height tier under 2024 PBCC Sec. 105.2 (Ord. G-7397): <=3 ft non-pool-barrier fences and same-material/height/location single-family replacements are exempt; fences between 3 ft and 7 ft require a City code & Zoning Ordinance permit only; fences >7 ft and swimming pool barriers require full permit review",
+        "Confirm retaining-wall height (<=40 inches from top of footing without surcharge or Class I/II/IIIA liquid impoundment) and prefabricated above-ground pool limits (<18 inches deep and <=5,000 gallons)",
+        "Pull separate building or electrical permits for EIFS synthetic stucco, non-exempt structural or egress locking-hardware work, electrical service disconnects, or premises wiring modifications"
+      ],
+      "technical_rules": [
+        "Exempt building work (2024 PBCC Sec. 105.2, Ord. G-7397, eff. Aug. 1, 2025): detached accessory structures <=200 sq ft (other than storm shelters; unaltered Intermodal Shipping Containers <=320 sq ft) complying with Phoenix Zoning Ordinance, non-pool-barrier fences <=3 ft, same-material/height/location single-family fence replacements, retaining walls <=40 inches from top of footing, platforms/sidewalks/driveways <=30 inches above adjacent grade, same-material roof replacement or recover, minor non-structural wall/ceiling patching, and above-ground prefabricated pools <18 inches deep and <=5,000 gallons",
+        "Permit triggers: fences 3–7 ft (City code & Zoning Ordinance permit only) and >7 ft or swimming pool barriers; retaining walls >40 inches or with surcharge; above-ground pools >=18 inches deep or >5,000 gallons; EIFS synthetic stucco; and egress door locking/security hardware changes",
+        "Exempt electrical work: cord-and-plug appliances, like-for-like <=60A switches/receptacles, and like-for-like <=125A circuit breakers or fuses (service disconnects and premises wiring modifications require a permit)"
+      ],
+      "prohibited_areas": [
+        "Exemptions from permit requirements under 2024 PBCC Sec. 105.2 (Ord. G-7397) do not authorize work in violation of the Phoenix Building Construction Code, Phoenix Zoning Ordinance, or other City of Phoenix ordinances"
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "phoenix_az_2024_ibc_ch1_pdf",
+          "quote": "Replacement of an existing permitted fence of the same material, height, and location, and accessory to a single-family residence. Fences between 3 feet and 7 feet high require a permit for City code and Zoning Ordinance requirements only."
+        },
+        {
+          "source_id": "phoenix_az_2024_ibc_ch1_pdf",
+          "quote": "Interior and exterior platforms, sidewalks and driveways not more than 30 inches (762 mm) above adjacent grade, and not over any basement or story below and are not part of an accessible route."
+        },
+        {
+          "source_id": "phoenix_az_2024_ibc_ch1_pdf",
+          "quote": "Roof covering replacement or roof recover with the same type of material as the original roofing."
+        },
+        {
+          "source_id": "phoenix_az_2024_ibc_ch1_pdf",
+          "quote": "Exception: Installation of an Exterior Insulation and Finish System (EIFS) requires a permit."
+        },
+        {
+          "source_id": "phoenix_az_2024_ibc_ch1_pdf",
+          "quote": "Replacement in kind of any circuit breaker other than a service disconnect, rated at 125 amperes or less, or any fuse."
+        }
+      ],
+      "source_urls": [
+        "https://www.phoenix.gov/content/dam/phoenix/pddsite/documents/codes-ordinances/amendmentcodes/2024-ibc-ch1.pdf"
+      ],
+      "capture_sha256s": {
+        "phoenix_az_2024_ibc_ch1_pdf": "1cbe5ce7c163a8e93d3700c539740f9739ddbdacaf92ae70f1918d1304b436a5"
+      },
+      "public_disclaimer": "Informational summary of dated public-record municipal permit guidance only; not legal advice. Local rules and exemptions can change — confirm current permit requirements directly with your local building department. InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
       "overlay_id": "tx-dallas__roofing-siding-windows-and-structural-permits",
       "city": "Dallas",
       "state": "TX",
@@ -4038,6 +4109,77 @@
         "san_francisco_ca_permit_exemptions": "1ea0505d5a087de1c6cf4f47bc72ae44b6f966b1ac59873b6d4f32255ad8c758"
       },
       "public_disclaimer": "Local permit and code examples are provided for general informational context as of 2026-12-28 and are not legal advice. Laws and municipal enforcement can change — verify current requirements directly with San Francisco Department of Building Inspection (DBI). InstaBids does not check, verify, or require contractor licenses or insurance.",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "overlay_id": "fl-tampa__work-exempt-and-express-permits",
+      "city": "Tampa",
+      "state": "FL",
+      "county": "Hillsborough",
+      "trade_slug": "roofer",
+      "pack_ids": [
+        "roof.repair",
+        "roof.replacement",
+        "siding.repair",
+        "siding.replacement",
+        "gutter.replacement",
+        "flooring.installation",
+        "carpet.installation",
+        "cabinet_refacing.renovation",
+        "plumbing.repair",
+        "hvac.replacement",
+        "water_heater.replacement",
+        "septic_system.repair"
+      ],
+      "local_building_department": "City of Tampa Construction Services",
+      "ordinance_or_packet": "City of Tampa Construction Services: Work Exempt from Permits (Sec. 5-105.2, Ord. No. 2009-27, as published on tampa.gov; City of Tampa municipal limits only) & Online Express Permits",
+      "checked_on": "2026-12-28",
+      "permit_required_summary": {
+        "en": "City of Tampa (Sec. 5-105.2) exempts flooring (carpet, vinyl, tile), painting, cabinetwork, shelving, and gutters regardless of cost, roof covering/re-roofing/repair <=500 sq ft, stucco or siding <=500 sq ft, detached sheds <=120 sq ft (maintaining setbacks), and leak/stoppage/septic-cleaning repairs—while offering no-plan-review online Express Permits for water heater replacements, A/C change-outs, and full roofing (emergency repair permit applications due the next working business day; informational summary—verify current local rules directly with Tampa Construction Services).",
+        "es": "La Ciudad de Tampa (Sec. 5-105.2) exime pisos (alfombra, vinilo, loseta), pintura, gabinetes, estantería y canaletas sin importar el costo, techado o reparación de techo <=500 pies cuadrados, estuco o revestimiento <=500 pies cuadrados, cobertizos <=120 pies cuadrados y destape de drenajes o reparación de fugas; ofrece permisos exprés en línea sin revisión de planos para calentadores, cambios de A/C y techos completos (confirme reglas vigentes directamente con Tampa Construction Services)."
+      },
+      "submittal_checklist": [
+        "Use City of Tampa's online Express Permits service for no-plan-review residential scopes including water heater replacements, A/C change-outs, and roofing >500 sq ft",
+        "Submit permit applications within the next working business day when emergency equipment repairs must be performed immediately",
+        "Maintain zoning setbacks even on permit-exempt detached sheds <=120 sq ft"
+      ],
+      "technical_rules": [
+        "Building exemptions (Sec. 5-105.2): floor coverings (carpet, vinyl, tile), painting, wallpapering, cabinetwork, shelving, and gutters (any cost); roof covering/re-roofing/repair <=500 sq ft; stucco or siding <=500 sq ft; detached sheds <=120 sq ft",
+        "Plumbing & mechanical exemptions: stopping leaks, unstopping sewers/drains, repairing faucets/valves, or cleaning a septic tank within property lines without replacing defective traps/pipes; portable HVAC units and replacement parts not altering approval",
+        "Express Permits (no plan review required): water heater replacement, A/C change-out, and roofing; emergency repairs require permit filing within the next working business day"
+      ],
+      "prohibited_areas": [
+        "Exemptions under City of Tampa Sec. 5-105.2 apply within City of Tampa limits only and do not authorize work violating the City of Tampa Code, zoning setbacks, or the Florida Building Code (including applicable roof-replacement code compliance rules)."
+      ],
+      "verbatim_quotes": [
+        {
+          "source_id": "tampa_fl_work_exempt_and_express_permits",
+          "quote": "Floor covering (carpet, vinyl, tile, etc.), painting, wallpapering, cabinetwork, furnishings, decorations, shelving and gutters do not require a building permit regardless of the cost of the work."
+        },
+        {
+          "source_id": "tampa_fl_work_exempt_and_express_permits",
+          "quote": "The installation of a new roof covering, or the recovering, re-roofing, or repairing of an existing roof covering, either of which is five hundred (500) square feet or less."
+        },
+        {
+          "source_id": "tampa_fl_work_exempt_and_express_permits",
+          "quote": "The application of stucco or siding provided such application covers an area, not in excess of five hundred (500) square feet."
+        },
+        {
+          "source_id": "tampa_fl_work_exempt_and_express_permits",
+          "quote": "Where equipment requirements and repairs must be performed in an emergency situation, the permit application shall be submitted within the next working business day to the building official."
+        },
+        {
+          "source_id": "tampa_fl_work_exempt_and_express_permits",
+          "quote": "Many projects do not require plan review (e.g. water heater replacement, A/C change-out, roofing, etc.) The permits issued for these projects can be obtained by using our Express Permits service."
+        }
+      ],
+      "source_urls": [
+        "https://www.tampa.gov/construction-services/how-do-i"
+      ],
+      "capture_sha256s": {
+        "tampa_fl_work_exempt_and_express_permits": "902f33784aa7d5c0d54d73402d1ab081bc434370d66feea3f7ab36d0744c7110"
+      },
+      "public_disclaimer": "Informational summary of dated public-record municipal permit guidance only; not legal advice. Local rules and exemptions can change — confirm current permit requirements directly with your local building department. InstaBids does not check, verify, or require contractor licenses or insurance.",
       "license": "CC-BY-4.0"
     },
     {
