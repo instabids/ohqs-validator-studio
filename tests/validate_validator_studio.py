@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate ohqs-validator-studio bundled OHQS v1.9.0 snapshots, zero-storage/XSS invariants, and link hygiene."""
+"""Validate ohqs-validator-studio bundled OHQS v1.10.0 snapshots, zero-storage/XSS invariants, and link hygiene."""
 import json
 import re
 import sys
@@ -8,7 +8,14 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 HELD_STATES = {"UT", "NJ", "CT", "RI", "ID"}
-EXCLUDED_OVERLAYS: set[str] = set()
+EXCLUDED_OVERLAYS = {
+    "az-phoenix__work-exempt-from-permit-building-and-electrical",
+    "ca-san-francisco__work-exempt-from-permit-interior-roof-and-exterior",
+    "fl-tampa__work-exempt-and-express-permits",
+    "mn-minneapolis__work-exempt-from-permit-exterior-and-interior",
+    "ca-sacramento__minor-permits-no-plans-required",
+    "fl-orlando__residential-permitting-plans-and-product-approvals",
+}
 
 
 def main() -> int:
@@ -28,14 +35,14 @@ def main() -> int:
     ov_doc = json.loads(ov_raw)
     overlays = ov_doc["overlays"]
 
-    assert len(forms) == 55, f"Expected 55 OHQS forms, got {len(forms)}"
-    assert five["total_packs"] == 53 and len(five["packs"]) == 53, f"Expected 53 5-module packs, got {len(five['packs'])}"
-    assert ov_doc["total_overlays"] == 67 and len(overlays) == 67, f"Expected 67 overlays, got {len(overlays)}"
+    assert len(forms) == 59, f"Expected 59 OHQS forms, got {len(forms)}"
+    assert five["total_packs"] == 57 and len(five["packs"]) == 57, f"Expected 57 5-module packs, got {len(five['packs'])}"
+    assert ov_doc["total_overlays"] == 71 and len(overlays) == 71, f"Expected 71 overlays, got {len(overlays)}"
 
     states = {o["state"] for o in overlays}
     cities = {(o["city"], o["state"]) for o in overlays}
     assert len(states) == 46 and "DC" in states and not (states & HELD_STATES), f"Unexpected jurisdictions: {states}"
-    assert len(cities) == 53, f"Expected 53 cities, got {len(cities)}"
+    assert len(cities) == 57, f"Expected 57 cities, got {len(cities)}"
     assert not ({o["overlay_id"] for o in overlays} & EXCLUDED_OVERLAYS), "Wave 9 in_audit overlay leaked"
 
     for o in overlays:
@@ -46,7 +53,7 @@ def main() -> int:
             p = urlparse(u)
             host = (p.hostname or "").lower()
             assert p.scheme == "https" and (
-                host.endswith(".gov") or host.endswith(".fl.us") or host in {"flrules.org", "www.davenportiowa.com"}
+                host.endswith(".gov") or host.endswith(".fl.us") or host in {"flrules.org", "www.davenportiowa.com", "www.houstonpermittingcenter.org", "dallascityhall.com", "www.denvergov.org"}
             ), f"Non-official source URL: {u}"
 
     assert "localStorage" not in html and "sessionStorage" not in html and "document.cookie" not in html
